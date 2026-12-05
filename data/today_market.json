@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T10:28:22.354114+09:00",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T17:26:03.509014+09:00",
   "source": "https://iroishi-bank.jp/market/",
   "policy": {
     "dealer_factor": 0.98,
@@ -35,51 +35,51 @@
       },
       {
         "label": "PT900ベース/K18コンビ(9:1)",
-        "source": 7458,
-        "dealer": 7309,
-        "general": 7090
+        "source": 7429,
+        "dealer": 7280,
+        "general": 7062
       },
       {
         "label": "PT850ベース/K18コンビ(9:1)",
-        "source": 7121,
-        "dealer": 6979,
-        "general": 6770
+        "source": 7091,
+        "dealer": 6949,
+        "general": 6741
       },
       {
         "label": "PT900ベース/K18コンビ(8:2)",
-        "source": 8563,
-        "dealer": 8392,
-        "general": 8140
+        "source": 8504,
+        "dealer": 8334,
+        "general": 8084
       },
       {
         "label": "PT850ベース/K18コンビ(8:2)",
-        "source": 8263,
-        "dealer": 8098,
-        "general": 7855
+        "source": 8203,
+        "dealer": 8039,
+        "general": 7798
       },
       {
         "label": "PT900ベース/K18コンビ(7:3)",
-        "source": 9467,
-        "dealer": 9278,
-        "general": 9000
+        "source": 9378,
+        "dealer": 9190,
+        "general": 8914
       },
       {
         "label": "PT850ベース/K18コンビ(7:3)",
-        "source": 9204,
-        "dealer": 9020,
-        "general": 8749
+        "source": 9116,
+        "dealer": 8934,
+        "general": 8666
       },
       {
         "label": "PT900ベース/K18コンビ(6:4)",
-        "source": 10371,
-        "dealer": 10164,
-        "general": 9859
+        "source": 10253,
+        "dealer": 10048,
+        "general": 9747
       },
       {
         "label": "PT850ベース/K18コンビ(6:4)",
-        "source": 10146,
-        "dealer": 9943,
-        "general": 9645
+        "source": 10028,
+        "dealer": 9827,
+        "general": 9532
       }
     ],
     "palladium": [],
