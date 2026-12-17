@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T20:55:49.640549+09:00",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T15:37:17.626762+09:00",
   "source": "https://iroishi-bank.jp/market/",
   "policy": {
     "dealer_factor": 0.98,
@@ -11,75 +11,75 @@
     "platinum": [
       {
         "label": "PT1000",
-        "source": 6895,
-        "dealer": 6757,
-        "general": 6554
+        "source": 6883,
+        "dealer": 6745,
+        "general": 6543
       },
       {
         "label": "PT950",
-        "source": 6533,
-        "dealer": 6402,
-        "general": 6210
+        "source": 6521,
+        "dealer": 6391,
+        "general": 6199
       },
       {
         "label": "PT900",
-        "source": 6742,
-        "dealer": 6607,
-        "general": 6409
+        "source": 6731,
+        "dealer": 6596,
+        "general": 6398
       },
       {
         "label": "PT850",
-        "source": 6381,
-        "dealer": 6253,
-        "general": 6065
+        "source": 6370,
+        "dealer": 6243,
+        "general": 6056
       },
       {
         "label": "PT900ベース/K18コンビ(9:1)",
-        "source": 7213,
-        "dealer": 7069,
-        "general": 6857
+        "source": 7192,
+        "dealer": 7048,
+        "general": 6837
       },
       {
         "label": "PT850ベース/K18コンビ(9:1)",
-        "source": 6888,
-        "dealer": 6750,
-        "general": 6548
+        "source": 6868,
+        "dealer": 6731,
+        "general": 6529
       },
       {
         "label": "PT900ベース/K18コンビ(8:2)",
-        "source": 8332,
-        "dealer": 8165,
-        "general": 7920
+        "source": 8302,
+        "dealer": 8136,
+        "general": 7892
       },
       {
         "label": "PT850ベース/K18コンビ(8:2)",
-        "source": 8043,
-        "dealer": 7882,
-        "general": 7646
+        "source": 8014,
+        "dealer": 7854,
+        "general": 7618
       },
       {
         "label": "PT900ベース/K18コンビ(7:3)",
-        "source": 9251,
-        "dealer": 9066,
-        "general": 8794
+        "source": 9213,
+        "dealer": 9029,
+        "general": 8758
       },
       {
         "label": "PT850ベース/K18コンビ(7:3)",
-        "source": 8999,
-        "dealer": 8819,
-        "general": 8554
+        "source": 8961,
+        "dealer": 8782,
+        "general": 8519
       },
       {
         "label": "PT900ベース/K18コンビ(6:4)",
-        "source": 10170,
-        "dealer": 9967,
-        "general": 9668
+        "source": 10123,
+        "dealer": 9921,
+        "general": 9623
       },
       {
         "label": "PT850ベース/K18コンビ(6:4)",
-        "source": 9954,
-        "dealer": 9755,
-        "general": 9462
+        "source": 9907,
+        "dealer": 9709,
+        "general": 9418
       }
     ],
     "palladium": [],
