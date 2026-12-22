@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T19:42:31.162751+09:00",
+  "generated_at": "2026-12-23T02:41:45.153451+09:00",
   "note": "fallback=GC/PL(USD)×JPY→JPY/gram",
   "gold": {
-    "price": 18713,
-    "diff": -167
+    "price": 18737,
+    "diff": -162
   },
   "platinum": {
-    "price": 6784,
-    "diff": -51
+    "price": 6778,
+    "diff": -63
   }
 }
